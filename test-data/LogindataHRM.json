@@ -1,0 +1,11 @@
+{
+    "UserName": "Admin",
+    "password": "admin123",
+    "timeout": 5000,
+    "email": "kaverikoushik@gmail.com",
+    "Name": "Koushik",
+    "FirstName": "K",
+    "Company": "Kanini",
+    "PhoneNumber" : "1234567890",
+    "Country" : "India"
+}

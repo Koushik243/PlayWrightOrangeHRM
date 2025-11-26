@@ -1,0 +1,345 @@
+
+<head>
+	
+	<meta name="title" content="Sign in to Navigate Opportunities | Infosys Careers">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no">
+	<meta name="description" content="Access exciting opportunities at Infosys Careers. Sign in to navigate diverse opportunities and shape your future. Explore growth and success with us.">   
+
+        <!--<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">-->
+		<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+		<!--<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>-->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+		
+		<link rel="stylesheet"  href="/auth/resources/tccj7/login/INTAP/css/style.css" />
+        <link href="/auth/resources/tccj7/login/INTAP/img/favicon.png" rel="icon"/>
+        <title>Sign in to Navigate Opportunities | Infosys Careers</title>
+		<script src="/auth/resources/tccj7/login/INTAP/js/script.js"></script>
+		  <!--<script type="text/javascript">
+        $(document).on('input', 'input,change,click', function () {
+            $("input").each(function () {
+                var a = $(this).val();
+                if (a) {
+                    $(this).parents('.field-bg').find('label').addClass('scrollUpText');
+                }
+                else {
+                    $(this).parents('.field-bg').find('label').removeClass('scrollUpText');
+                }
+            });
+        });
+        $('body').on('click', function () {
+            $("input").each(function () {
+                var a = $(this).val();
+                if (a) {
+                    $(this).parents('.field-bg').find('label').addClass('scrollUpText');
+                }
+                else {
+                    $(this).parents('.field-bg').find('label').removeClass('scrollUpText');
+                }
+            });
+        });
+    </script>
+        <script>
+            function togglePasswordOn() {
+            var x = document.getElementById("password");
+            if (x.type === "password") {
+                x.type = "text";
+                document.getElementById("icon-hide").classList.remove("d-block");
+                document.getElementById("icon-hide").classList.add("d-none");
+
+                document.getElementById("icon-open").classList.remove("d-none");
+                document.getElementById("icon-open").classList.add("d-block");
+
+            } else {
+                x.type = "password";
+                document.getElementById("icon-open").classList.remove("d-block");
+                document.getElementById("icon-open").classList.add("d-none");
+
+                document.getElementById("icon-hide").classList.remove("d-none");
+                document.getElementById("icon-hide").classList.add("d-block");
+            }
+        }
+
+		function patternCheckPm()
+		{
+			var password = document.getElementById("password").value;
+            if(password)
+            {
+                document.getElementById('pass_pattren').innerHTML = "";              
+            }   
+		}
+        function patternCheck() {
+		
+            const str = /(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}/;
+            var password = document.getElementById("password").value;
+            if(!password)
+            {
+                document.getElementById('pass_pattren').innerHTML = "Field is mandatory";
+                return false;
+            }  
+			return true;
+        }
+
+
+		function patternCheckEm()
+		{
+		  var email = document.getElementById("username").value;
+		   if(email)
+		   {
+		    document.getElementById('email_pattren').innerHTML = "";
+		   }
+			if (!email.match(mailformat)) {
+				document.getElementById('email_pattren').innerHTML = "Please enter a valid Email ID";
+				return false;
+			}
+		}
+		
+        function patternCheckEmail() {
+		
+            var email = document.getElementById("username").value;
+            if(!email)
+            {
+                document.getElementById('email_pattren').innerHTML = "Field is mandatory";
+                return false;
+            } 
+            var mailformat = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/;
+            if (!email.match(mailformat)) {
+                document.getElementById('email_pattren').innerHTML = "Please enter a valid Email ID";
+                return false;
+            } else {
+               // document.getElementById('email_pattren').innerHTML = '';
+                return true;
+            }
+         
+        }
+
+        function validateMethod(validator) {    
+
+            if(!patternCheckEmail() && !patternCheck())
+            {
+                return false;
+            }
+            if(!patternCheckEmail())
+            {
+                return false;
+            }
+            
+            if(!patternCheck())
+            {
+                return false;
+            }
+            document.getElementById('errorMessage').innerHTML = '';
+            if(validator == 'submit')
+            {     
+                var password = document.getElementById("password").value;   
+                var email = document.getElementById("username").value;       
+                console.log('password',password)
+                console.log('email',email)
+                var x = document.getElementById("snackbar");
+                // Add the "show" class to DIV
+                x.className = "show";
+                // After 3 seconds, remove the show class from DIV
+                setTimeout(function(){ x.className = x.className.replace("show", ""); }, 6000);
+			  
+				document.getElementById('errorMessage').innerHTML = 'Invalid Username or Password';
+                return false;
+                //KEYCLOAK Users - Add your script here
+            }
+           
+        }   
+        </script>-->
+<SCRIPT> if (typeof history.replaceState === 'function') {  history.replaceState({}, "some title", "https://intapidm.infosysapps.com/auth/realms/careersite/login-actions/authenticate?execution=491135f9-ac83-4d11-be92-322a3124a7aa&client_id=careersite&tab_id=sS4MtzHuic4&client_data=eyJydSI6Imh0dHBzOi8vY2FyZWVyLmluZm9zeXMuY29tL2pvYnMvcHJpdmFjeS1jb25zZW50IiwicnQiOiJjb2RlIiwicm0iOiJmcmFnbWVudCIsInN0IjoiYTQwOGJjZjctMDQ1OS00NDAwLThjNGMtZjJkYWNkMGVkMDk1In0"); }</SCRIPT>
+<script>(window.BOOMR_mq=window.BOOMR_mq||[]).push(["addVar",{"rua.upush":"false","rua.cpush":"false","rua.upre":"false","rua.cpre":"false","rua.uprl":"false","rua.cprl":"false","rua.cprf":"false","rua.trans":"","rua.cook":"false","rua.ims":"false","rua.ufprl":"false","rua.cfprl":"false","rua.isuxp":"false","rua.texp":"norulematch","rua.ceh":"false","rua.ueh":"false","rua.ieh.st":"0"}]);</script>
+                              <script>!function(a){var e="https://s.go-mpulse.net/boomerang/",t="addEventListener";if("False"=="True")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="HHXN6-FWASC-HR4HQ-8AYXB-PSARP",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement("iframe");if(a[t])a[t]("load",n,!1);else if(a.attachEvent)a.attachEvent("onload",n);r.src="javascript:void(0)",r.title="",r.role="presentation",(r.frameElement||r).style.cssText="width:0;height:0;border:0;display:none;",o=document.getElementsByTagName("script")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src="javascript:var d=document.open();d.domain='"+i+"';void(0);",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement("script");if(i)this.domain=i;a.id="boomr-if-as",a.src=e+"HHXN6-FWASC-HR4HQ-8AYXB-PSARP",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write("<bo"+'dy onload="document._l();">'),_.close()}}(),"".length>0)if(a&&"performance"in a&&a.performance&&"function"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e=""=="true"?1:0,t="cookiepresent",n="gh4smtixhim6g2inqraa-f-8af555289-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,_={"ak.v":"39","ak.cp":"958426","ak.ai":parseInt("614201",10),"ak.ol":"0","ak.cr":14,"ak.ipv":4,"ak.proto":"h2","ak.rid":"9818028","ak.r":37668,"ak.a2":e,"ak.m":"a","ak.n":"essl","ak.bpcip":"49.249.38.0","ak.cport":22450,"ak.gh":"23.32.57.14","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1762493504","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==htEmWtb6FfEdQUslXV33ubaRwj5sPKL0EyobU6P8bCSXv+XqD28gtNpHWdQI3mFuhBjwOSkmAj6qXKzFyyzRB5kpNp81JEGYYCH3sFJK0qst4m5BBL9j0kwoU4FuZjDt36GAN+pqi/uReK4JAzumNa0qaaJDVz96zr+Qsq9RPeSjnijDCc5BF419ReOiI53zj6hZLVGsdzxqcKJudBvE6TjlTa1m34a6CV5K4hw4ynMam16sAPF+AGXvgp0Lax+7pLHiuuvMHMfe3fjB8byvth/Auzb5zt+FEtufOW3gZEbu4LffjDAnca2sWkPAgP/aC30tg4a26UJZJvAyXptcr/D8a0tpDsLHKGBjZ7kdobw7E6EgtXZczJSg8fXJinq6cw7YbwIgbmtLAoQQqmCrgLrxP/S0by/+69naDAp8HGM=","ak.pv":"19","ak.dpoabenc":"","ak.tf":i};if(""!==t)_["ak.ruds"]=t;var o={i:!1,av:function(e){var t="http.initiator";if(e&&(!e[t]||"spa_hard"===e[t]))_["ak.feo"]=void 0!==a.aFeoApplied?1:0,BOOMR.addVar(_)},rv:function(){var a=["ak.bpcip","ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(a)}};BOOMR.plugins.AK={akVars:_,akDNSPreFetchDomain:n,init:function(){if(!o.i){var a=BOOMR.subscribe;a("before_beacon",o.av,null,null),a("onbeacon",o.rv,null,null),o.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+
+    
+	
+ <body class="container-fluid signin_form">
+ 
+ <!--Logo change -->
+ <div class="logIn_logo">
+	<a  href="javascript:void(0)" onclick="redirect()">
+		<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="86px"
+			height="32px" viewBox="0 309.9 595.3 224" enable-background="new 0 309.9 595.3 224" xml:space="preserve"
+			class="logo">
+			<path id="logo" fill="#fff" d="M577.1,347.4c9.7,0,18.2-8,18.2-18.2c0-9.7-8-18.2-18.2-18.2c-9.7,0-18.2,8-18.2,18.2
+		  C559.4,339.4,567.4,347.4,577.1,347.4L577.1,347.4z M562.1,329.3c0-8.4,7.1-15.5,15.5-15.5c8.4,0,15.5,7.1,15.5,15.5
+		  c0,8.4-7.1,15.5-15.5,15.5C568.7,344.8,562.1,337.7,562.1,329.3L562.1,329.3z M570.5,338.6h3.5v-8h4l3.1,7.5h4l-3.5-8.4
+		  c1.3-0.4,3.1-1.3,3.1-4.9c0-5.3-4-6.2-7.5-6.2h-6.2v19.9H570.5z M574,322.6h4c2.2,0,3.1,0.9,3.1,2.7s-1.3,2.7-3.1,2.7h-4V322.6
+		  L574,322.6z M0,337.2L0,337.2V316h21.3v21.3l0,0v134.2v0.4v20.8H0v-21.3V471V337.2L0,337.2z M216.6,428.5
+		  c0.4,32.3,20.4,58,44.7,57.6c24.4-0.4,43.4-27,43-58.9c-0.4-32.3-20.4-58-44.7-57.6C235.2,370,216.1,396.1,216.6,428.5L216.6,428.5z
+		   M392.9,389.5c0.4,1.3-0.9-1.8-0.9-1.8L392.9,389.5L392.9,389.5z M407.5,522.8c0.9-1.8,2.2-4,4-7.5L407.5,522.8L407.5,522.8z
+		   M408.8,378.4c0.4,0.9,0.4,1.3,0.9,2.2l7.1,17.7L408.8,378.4L408.8,378.4z M319.3,467c13.3,12,24.8,18.2,40.3,18.2
+		  c15.5,0,29.2-7.5,29.2-22.1c0-12.4-10.6-19.5-30.1-27.5c-16.4-7.1-28.3-12-35-22.1c0.9,4.4,1.3,8.9,1.3,13.7
+		  c0,39.4-28.8,71.3-64.2,71.3s-64.2-31.9-64.2-71.3c0-23.9,10.6-44.7,26.6-58h-43.4v102.3v0.4v21.3h-19v-20.4c0-0.4,0-0.9,0-0.9
+		  V369.1h-16.8v-12.8h17.3c2.2-26.1,18.2-40.7,40.7-40.7c14.6,0,22.6,1.3,27,3.5v17.7c0,1.3,0,2.2,0,2.2h-0.9
+		  c-7.1-6.6-13.7-11.1-29.7-11.1c-12.8,0-21.3,10.2-18.2,28.3h72.2c3.1-0.4,6.2-0.9,9.3-0.9c25.7,0,47.8,16.8,58,41.2
+		  c0-1.3,0-2.7,0-4.4c0-25.2,24.8-36.3,50-36.3c0.9,0,1.8,0,2.7,0c8.9,0,21.7,2.7,29.7,4.9l7.1,17.3l8,19.9l21.3,53.1l2.7,8.4l2.7-8.4
+		  l27.5-67.8c4.9-18.6,25.2-26.6,46.9-26.6c11.1,0,19,1.3,28.8,4.9V382c-12-8.9-20.4-13.7-34.1-13.7c-12,0-26.1,5.3-26.1,23
+		  c-0.4,13.3,7.5,15.5,31,27c19,8.4,36.8,17.3,36.8,38.5c0,35.4-35,41.6-51.8,41.6c-15.1,0-29.2-3.5-36.8-10.2v-23.5l1.3,0.9
+		  c13.7,12.8,26.1,19.5,41.6,19.5s29.2-7.5,29.2-22.1c0-12.4-10.6-19.5-30.1-27.5c-18.6-8-30.6-13.3-35.4-26.6
+		  c-7.5,18.2-42.5,103.6-50.9,121.8h-18.6l4.4-8.4l4-7.5v-0.4c4.9-9.3,11.5-23.9,17.7-38.1l-36.3-87.7c-0.4-0.4-0.9-1.8-2.2-4.4
+		  c-2.7-6.2-5.3-12.4-13.3-15.1c-4-1.3-8.9-2.2-13.7-2.2c-12,0-27,5.3-27,23c-0.4,13.3,8.4,15.5,31.9,27c19,8.4,36.8,17.3,36.8,38.5
+		  c0,35.4-35,41.6-51.8,41.6c-13.3,0-26.1-3.1-34.1-8L319.3,467L319.3,467z M61.1,357.6l0.4,15.5v0.9l0,0c0.4-0.4,0.4-1.3,0.9-1.8
+		  c8-8.4,17.7-16.8,41.2-16.8c22.6,0,36.8,19,37.6,31V471v0.4v21.3h-19v-25.2v-72.2c0-15.1-13.3-25.7-29.2-25.7
+		  c-13.3,0-30.6,12-31,24.4v77.5v0.4v20.8H42.5v-21.3v-96.1v-17.7h3.5h10.6L61.1,357.6L61.1,357.6z"></path>
+		</svg>		
+	</a>
+	</div>
+		
+		<div class="nav_menu">        
+		
+		<a rel="noopener noreferrer" tabindex="7" href="https://career.infosys.com/offerValidation" class="nav_menu1" target="_blank">Validate and Accept Offer</a>
+		
+		<a rel="noopener noreferrer" tabindex="7" href="https://www.infosys.com/careers/apply/recruitment-fraud-alert.html" class="nav_menu2" target="_blank">Recruitment Fraud Alert</a>
+		
+		</div>
+		
+    <div class="row inner_signin_form">
+			<div>
+                <h3 name="signup_form" class="signIn">Log In</h3>
+                <span id="close" class="close_btn"  onclick="redirect()"><img src="/auth/resources/tccj7/login/INTAP/img/icon-close.png"></span>
+            </div>
+			<br>
+            <div class="col-md-12">
+			
+               <form id="kc-form-login" class="form" onsubmit="login.disabled = true; return true;" action="https://intapidm.infosysapps.com/auth/realms/careersite/login-actions/authenticate?session_code=dpsZVpAjm0zpRoNivSn0JkXlywiScnQfZa4klCZmJGg&amp;execution=491135f9-ac83-4d11-be92-322a3124a7aa&amp;client_id=careersite&amp;tab_id=sS4MtzHuic4&amp;client_data=eyJydSI6Imh0dHBzOi8vY2FyZWVyLmluZm9zeXMuY29tL2pvYnMvcHJpdmFjeS1jb25zZW50IiwicnQiOiJjb2RlIiwicm0iOiJmcmFnbWVudCIsInN0IjoiYTQwOGJjZjctMDQ1OS00NDAwLThjNGMtZjJkYWNkMGVkMDk1In0" method="post">
+					<div class="row">
+						<div class="col-md-12">
+							<div class="field-bg">
+								<input type="email" id="username" onkeyup="patternCheckEm()" class="login-field" required name="username" tabindex="1" autocomplete="off">
+								<span class="highlight"></span>
+								<span class="bar"></span>
+								<label for="emailId" name="emailIdname">Email Id</label>
+								<!--<input type="hidden" name="bm-telemetry" id="bm-telemetry">-->
+								<span id="alerttitle"></span>
+								<span style="color: red;">
+                                    <p id="email_pattren"></p>
+                                </span>
+							</div>
+						</div>
+                    
+						<div class="col-md-12">
+							<div class="field-bg">
+						  
+								<input id="password" formControlName="password" onkeyup="patternCheckPm()" required class="login-field" type="password" name="password" tabindex="2" autocomplete="off">
+								<span class="field-icon d-block cursor-pointer" id="icon-hide"
+                                    onclick="togglePasswordOn()"><img src="/auth/resources/tccj7/login/INTAP/img/icon-eye.png"
+                                        alt="hide icon"></span>
+                                <span class="field-icon d-none cursor-pointer" id="icon-open"
+                                    onclick="togglePasswordOn()"> <img src="/auth/resources/tccj7/login/INTAP/img/icon-eye-open.png"
+                                        alt="open icon"></span>
+								<span class="highlight"></span>
+								<span class="bar"></span>
+								<label for="password" name="pswd">password</label>
+								<span id="alerttitle"></span>
+							</div>
+						</div>
+					
+						<div class="col-md-12">
+                             <button type="input" id="btnSubmit" class="custom-color apply-custom"
+                                onclick="return validateMethod('submit')" tabindex="3">
+                                <span class="customButtontext">Login</span></button>
+								<span id="alerttitle"></span><br>
+									<p style="color: red; text-align: center;"> <span id="input-error" class="" aria-live="polite">
+                                    Invalid username or password.
+									</span></p>
+							
+						</div>
+						<!--<div class="col-md-12 forgotPasswd">
+							<a tabindex="6" href="https://career.infosys.com/forgot-password">Forgot password?</a>
+						</div>-->
+						
+						<div class="col-md-12" style="padding-top: 20px;">
+							<div class="row">
+							<div class="col-6 col-md-6">
+								<a tabindex="6" class="forgotPasswd" href="https://career.infosys.com/forgot-password">Forgot password?</a>
+
+							</div>
+							<div class="col-6 col-md-6 registerDiv">
+								<span class="newuser-txt">New user?</span><a tabindex="6" class="forgotPasswd" href="https://career.infosys.com/register">Register</a>
+							</div>
+							</div>
+						</div>
+					
+					
+							
+						<div class="col-md-12 secondaryText">
+							You can also login using
+						</div>
+					
+					
+						<div class="col-md-12 socialLogin">
+								<div id="kc-social-providers" class="">
+								<!--<hr/>
+								<h4>Or sign in with</h4>-->
+		
+								<div class=" ">
+									<a href="/auth/realms/careersite/broker/google/login?client_id=careersite&amp;tab_id=sS4MtzHuic4&amp;client_data=eyJydSI6Imh0dHBzOi8vY2FyZWVyLmluZm9zeXMuY29tL2pvYnMvcHJpdmFjeS1jb25zZW50IiwicnQiOiJjb2RlIiwicm0iOiJmcmFnbWVudCIsInN0IjoiYTQwOGJjZjctMDQ1OS00NDAwLThjNGMtZjJkYWNkMGVkMDk1In0&amp;session_code=dpsZVpAjm0zpRoNivSn0JkXlywiScnQfZa4klCZmJGg" id="zocial-google" class="zocial google" style="text-decoration: none;"> 
+									<span><img src="/auth/resources/tccj7/login/INTAP/img/googleB.svg" alt="Google login"></span>
+									</a>
+									<a href="/auth/realms/careersite/broker/facebook/login?client_id=careersite&amp;tab_id=sS4MtzHuic4&amp;client_data=eyJydSI6Imh0dHBzOi8vY2FyZWVyLmluZm9zeXMuY29tL2pvYnMvcHJpdmFjeS1jb25zZW50IiwicnQiOiJjb2RlIiwicm0iOiJmcmFnbWVudCIsInN0IjoiYTQwOGJjZjctMDQ1OS00NDAwLThjNGMtZjJkYWNkMGVkMDk1In0&amp;session_code=dpsZVpAjm0zpRoNivSn0JkXlywiScnQfZa4klCZmJGg" id="zocial-facebook" class="zocial facebook" style="text-decoration: none;"> 
+									<span class="marL32"><img src="/auth/resources/tccj7/login/INTAP/img/facebookB.svg" alt="Facebook login"></span>
+									</a>
+									<a href="/auth/realms/careersite/broker/linkedin-openid-connect/login?client_id=careersite&amp;tab_id=sS4MtzHuic4&amp;client_data=eyJydSI6Imh0dHBzOi8vY2FyZWVyLmluZm9zeXMuY29tL2pvYnMvcHJpdmFjeS1jb25zZW50IiwicnQiOiJjb2RlIiwicm0iOiJmcmFnbWVudCIsInN0IjoiYTQwOGJjZjctMDQ1OS00NDAwLThjNGMtZjJkYWNkMGVkMDk1In0&amp;session_code=dpsZVpAjm0zpRoNivSn0JkXlywiScnQfZa4klCZmJGg" id="zocial-linkedin-openid-connect" class="zocial linkedin-openid-connect" style="text-decoration: none;"> 
+									<span class="marL32"><img src="/auth/resources/tccj7/login/INTAP/img/linkedinB.svg" alt="LinkedIn login"></span>
+									</a>
+									<a href="/auth/realms/careersite/broker/twitter/login?client_id=careersite&amp;tab_id=sS4MtzHuic4&amp;client_data=eyJydSI6Imh0dHBzOi8vY2FyZWVyLmluZm9zeXMuY29tL2pvYnMvcHJpdmFjeS1jb25zZW50IiwicnQiOiJjb2RlIiwicm0iOiJmcmFnbWVudCIsInN0IjoiYTQwOGJjZjctMDQ1OS00NDAwLThjNGMtZjJkYWNkMGVkMDk1In0&amp;session_code=dpsZVpAjm0zpRoNivSn0JkXlywiScnQfZa4klCZmJGg" id="zocial-twitter" class="zocial twitter" style="text-decoration: none;"> 
+									<span class="marL32"><img src="/auth/resources/tccj7/login/INTAP/img/twitter.svg" alt="Twitter login"></span>
+									</a>
+						
+                        
+                    
+								</div>
+								</div>
+                        
+						</div>  
+						
+						<div class="col-md-12 copyRights">
+					<i>DISCLAIMER : Logging in to this Infosys Career Portal using your social media account/handle is entirely optional and any data gathered by such social media websites will be subject to the privacy policies of those platforms. You should read their privacy policies carefully before using this feature.</i> 
+					</div>
+					
+                    <!--<div class="col-md-12 marT40">
+                        		
+					<div id="kc-registration">
+						<span>New user? <a tabindex="6" href="https://career.infosys.com/register">Register</a></span>
+					</div>
+					-->
+    
+                    </div>
+					
+					<br>
+					
+			
+						<!--<div class="col-md-12 mail" style="font-size: 15px;"> <strong>
+							<i class="fa fa-envelope" aria-hidden="true"></i>
+							<img src="/auth/resources/tccj7/login/INTAP/img/envelope.svg">
+							For issues with logging into the Careers site, please write to us at: </strong><br><a href="mailto:Talent-Acquisition@infosys.com">Talent-Acquisition@infosys.com</a>
+						</div>-->
+						<div class="col-md-12 mail mailContent"> 
+							<div class="col-1 col-md-1 envelope">
+							<i class="fa fa-envelope" aria-hidden="true"></i>
+							<img src="/auth/resources/tccj7/login/INTAP/img/envelope.svg" class="postImg-style">
+							</div>
+							<div class="col-10 col-md-10 emailTxt">
+								<span >
+									For issues with logging into the Careers site, please write to us at: </span><span><br><a href="mailto:Talent-Acquisition@infosys.com"  style="color:#8626C3">Talent-Acquisition@infosys.com</a>
+							</div>
+							
+							
+						</div>
+						<br>
+								<div class="col-md-12 copyRights">
+									Copyright © 2025 Infosys Limited
+								</div>
+					</div>
+                </form>
+            </div>
+			
+			
+			
+			
+       </div>
+         
+   <script type="text/javascript" nonce="4cc394050e54e7c06f04488244af1b18" src="/Gb7l_9pUmhLHoRnXXA/k1YJwQtmmarNVk/NiohS1Jc/TWQ/YdQ5fKmo"></script></body>
+   

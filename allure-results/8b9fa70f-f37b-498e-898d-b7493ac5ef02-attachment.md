@@ -1,0 +1,231 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic:
+    - complementary [ref=e4]:
+      - navigation "Sidepanel" [ref=e5]:
+        - generic [ref=e6]:
+          - link "client brand banner" [ref=e7] [cursor=pointer]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=e9]
+          - text: 
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - generic [ref=e12]:
+              - textbox "Search" [ref=e15]
+              - button "" [ref=e16] [cursor=pointer]:
+                - generic [ref=e17]: 
+            - separator [ref=e18]
+          - list [ref=e19]:
+            - listitem [ref=e20]:
+              - link "Admin" [ref=e21] [cursor=pointer]:
+                - /url: /web/index.php/admin/viewAdminModule
+                - generic [ref=e24]: Admin
+            - listitem [ref=e25]:
+              - link "PIM" [ref=e26] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewPimModule
+                - generic [ref=e40]: PIM
+            - listitem [ref=e41]:
+              - link "Leave" [ref=e42] [cursor=pointer]:
+                - /url: /web/index.php/leave/viewLeaveModule
+                - generic [ref=e45]: Leave
+            - listitem [ref=e46]:
+              - link "Time" [ref=e47] [cursor=pointer]:
+                - /url: /web/index.php/time/viewTimeModule
+                - generic [ref=e53]: Time
+            - listitem [ref=e54]:
+              - link "My Info" [ref=e55] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewMyDetails
+                - generic [ref=e61]: My Info
+            - listitem [ref=e62]:
+              - link "Dashboard" [ref=e63] [cursor=pointer]:
+                - /url: /web/index.php/dashboard/index
+                - generic [ref=e66]: Dashboard
+            - listitem [ref=e67]:
+              - link "Maintenance" [ref=e68] [cursor=pointer]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+                - generic [ref=e72]: Maintenance
+            - listitem [ref=e73]:
+              - link "Claim" [ref=e74] [cursor=pointer]:
+                - /url: /web/index.php/claim/viewClaimModule
+                - img [ref=e77]
+                - generic [ref=e81]: Claim
+            - listitem [ref=e82]:
+              - link "Buzz" [ref=e83] [cursor=pointer]:
+                - /url: /web/index.php/buzz/viewBuzz
+                - generic [ref=e86]: Buzz
+    - banner [ref=e87]:
+      - generic [ref=e88]:
+        - generic [ref=e89]:
+          - text: 
+          - heading "Dashboard" [level=6] [ref=e91]
+        - link "Upgrade" [ref=e93]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=e94] [cursor=pointer]: Upgrade
+        - list [ref=e100]:
+          - listitem [ref=e101]:
+            - generic [ref=e102] [cursor=pointer]:
+              - img "profile picture" [ref=e103]
+              - paragraph [ref=e104]: "${firstName}Test37c94 ${lastName}Userc9172"
+              - generic [ref=e105]: 
+      - navigation "Topbar Menu" [ref=e107]:
+        - list [ref=e108]:
+          - button "" [ref=e110] [cursor=pointer]:
+            - generic [ref=e111]: 
+  - generic [ref=e112]:
+    - generic [ref=e114]:
+      - generic [ref=e116]:
+        - generic [ref=e118]:
+          - generic [ref=e119]: 
+          - paragraph [ref=e120]: Time at Work
+        - separator [ref=e121]
+        - generic [ref=e123]:
+          - generic [ref=e124]:
+            - img "profile picture" [ref=e126]
+            - generic [ref=e127]:
+              - paragraph [ref=e128]: Punched Out
+              - paragraph [ref=e129]: "Punched Out: Nov 19th at 05:33 PM (GMT 5.5)"
+          - generic [ref=e130]:
+            - generic [ref=e131]: 19h 31m Today
+            - button "" [ref=e132] [cursor=pointer]:
+              - generic [ref=e133]: 
+          - separator [ref=e134]
+          - generic [ref=e135]:
+            - generic [ref=e136]:
+              - paragraph [ref=e137]: This Week
+              - paragraph [ref=e138]: Nov 10 - Nov 16
+            - generic [ref=e139]:
+              - generic [ref=e140]: 
+              - paragraph [ref=e141]: 102h 29m
+      - generic [ref=e145]:
+        - generic [ref=e147]:
+          - generic [ref=e148]: 
+          - paragraph [ref=e149]: My Actions
+        - separator [ref=e150]
+        - generic [ref=e152]:
+          - img "No Content" [ref=e153]
+          - paragraph [ref=e154]: No Pending Actions to Perform
+      - generic [ref=e156]:
+        - generic [ref=e158]:
+          - generic [ref=e159]: 
+          - paragraph [ref=e160]: Quick Launch
+        - separator [ref=e161]
+        - generic [ref=e163]:
+          - generic [ref=e164]:
+            - button "Assign Leave" [ref=e165] [cursor=pointer]
+            - generic "Assign Leave" [ref=e168]:
+              - paragraph [ref=e169]: Assign Leave
+          - generic [ref=e170]:
+            - button "Leave List" [ref=e171] [cursor=pointer]
+            - generic "Leave List" [ref=e178]:
+              - paragraph [ref=e179]: Leave List
+          - generic [ref=e180]:
+            - button "Timesheets" [ref=e181] [cursor=pointer]
+            - generic "Timesheets" [ref=e187]:
+              - paragraph [ref=e188]: Timesheets
+          - generic [ref=e189]:
+            - button "Apply Leave" [ref=e190] [cursor=pointer]
+            - generic "Apply Leave" [ref=e193]:
+              - paragraph [ref=e194]: Apply Leave
+          - generic [ref=e195]:
+            - button "My Leave" [ref=e196] [cursor=pointer]
+            - generic "My Leave" [ref=e201]:
+              - paragraph [ref=e202]: My Leave
+          - generic [ref=e203]:
+            - button "My Timesheet" [ref=e204] [cursor=pointer]
+            - generic "My Timesheet" [ref=e207]:
+              - paragraph [ref=e208]: My Timesheet
+      - generic [ref=e210]:
+        - generic [ref=e212]:
+          - generic [ref=e213]: 
+          - paragraph [ref=e214]: Buzz Latest Posts
+        - separator [ref=e215]
+        - generic [ref=e217]:
+          - generic [ref=e218]:
+            - generic [ref=e219] [cursor=pointer]:
+              - img "profile picture" [ref=e221]
+              - generic [ref=e222]:
+                - paragraph [ref=e223]: Mohamed Tawfeek
+                - paragraph [ref=e224]: 2025-11-12 06:35 PM
+            - separator [ref=e225]
+            - paragraph [ref=e226]: hello
+          - generic [ref=e227]:
+            - generic [ref=e228] [cursor=pointer]:
+              - img "profile picture" [ref=e230]
+              - generic [ref=e231]:
+                - paragraph [ref=e232]: "${firstName}Test37c94 ${middleName} ${lastName}Userc9172"
+                - paragraph [ref=e233]: 2025-11-12 06:29 PM
+            - separator [ref=e234]
+            - paragraph [ref=e235]: asdfasdf
+          - generic [ref=e236]:
+            - generic [ref=e237] [cursor=pointer]:
+              - img "profile picture" [ref=e239]
+              - generic [ref=e240]:
+                - paragraph [ref=e241]: "${firstName}Test37c94 ${middleName} ${lastName}Userc9172"
+                - paragraph [ref=e242]: 2025-11-12 05:57 PM
+            - separator [ref=e243]
+            - paragraph [ref=e244]: hi
+            - img [ref=e245]
+          - generic [ref=e246]:
+            - generic [ref=e247] [cursor=pointer]:
+              - img "profile picture" [ref=e249]
+              - generic [ref=e250]:
+                - paragraph [ref=e251]: "${firstName}Test37c94 ${middleName} ${lastName}Userc9172"
+                - paragraph [ref=e252]: 2025-11-12 05:40 PM
+            - separator [ref=e253]
+            - paragraph [ref=e254]: Hi Fer, have you finished the frontend?
+          - generic [ref=e255]:
+            - generic [ref=e256] [cursor=pointer]:
+              - img "profile picture" [ref=e258]
+              - generic [ref=e259]:
+                - paragraph [ref=e260]: "${firstName}Test37c94 ${middleName} ${lastName}Userc9172"
+                - paragraph [ref=e261]: 2025-11-12 05:38 PM
+            - separator [ref=e262]
+            - paragraph [ref=e263]: test
+      - generic [ref=e265]:
+        - generic [ref=e266]:
+          - paragraph [ref=e271]: Employees on Leave Today
+          - generic [ref=e272] [cursor=pointer]: 
+        - separator [ref=e273]
+        - generic [ref=e275]:
+          - img "No Content" [ref=e276]
+          - paragraph [ref=e277]: No Employees are on Leave Today
+      - generic [ref=e279]:
+        - generic [ref=e281]:
+          - generic [ref=e282]: 
+          - paragraph [ref=e283]: Employee Distribution by Sub Unit
+        - separator [ref=e284]
+        - list [ref=e289]:
+          - listitem [ref=e290] [cursor=pointer]:
+            - generic "Engineering" [ref=e292]
+          - listitem [ref=e293] [cursor=pointer]:
+            - generic "Administration" [ref=e295]
+          - listitem [ref=e296] [cursor=pointer]:
+            - generic "Human Resources" [ref=e298]
+          - listitem [ref=e299] [cursor=pointer]:
+            - generic "Client Services" [ref=e301]
+          - listitem [ref=e302] [cursor=pointer]:
+            - generic "Finance" [ref=e304]
+          - listitem [ref=e305] [cursor=pointer]:
+            - generic "Unassigned" [ref=e307]
+      - generic [ref=e309]:
+        - generic [ref=e311]:
+          - generic [ref=e312]: 
+          - paragraph [ref=e313]: Employee Distribution by Location
+        - separator [ref=e314]
+        - list [ref=e319]:
+          - listitem [ref=e320] [cursor=pointer]:
+            - generic "Texas R&D" [ref=e322]
+          - listitem [ref=e323] [cursor=pointer]:
+            - generic "New York Sales Office" [ref=e325]
+          - listitem [ref=e326] [cursor=pointer]:
+            - generic "Unassigned" [ref=e328]
+    - generic [ref=e329]:
+      - paragraph [ref=e330]: OrangeHRM OS 5.7
+      - paragraph [ref=e331]:
+        - text: © 2005 - 2025
+        - link "OrangeHRM, Inc" [ref=e332] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.
+```
